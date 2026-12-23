@@ -15,10 +15,10 @@ An MCP server with five tools:
 ## Install
 
 1. Install Python 3.10 or newer: `winget install Python.Python.3.13`, then open a new PowerShell window.
-2. Download this repository and set it up (replace `YOUR-NAME`):
+2. Download this repository and set it up:
 
 ```powershell
-git clone https://github.com/YOUR-NAME/terminal-mcp.git C:\terminal-mcp
+git clone https://github.com/mankeyss/terminal-mcp.git C:\terminal-mcp
 cd C:\terminal-mcp
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
